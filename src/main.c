@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "operations.h"
+#include "../include/operations.h"
 
 int main() {
     int x = 10, y = 5;
@@ -24,6 +24,8 @@ int main() {
 
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
+    printf("Puissance : %d puissance %d = %d\n",
+       x, y, puissance(x, y));
 
     return 0;
 }
